@@ -1,0 +1,11 @@
+# Cargo build output (every day's project)
+target/
+
+# rustfmt backups
+**/*.rs.bk
+
+# MSVC debug info
+*.pdb
+
+# macOS
+.DS_Store

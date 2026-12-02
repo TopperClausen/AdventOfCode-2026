@@ -11,7 +11,7 @@ Every line of solution code here is written by hand. The point is to learn Rust,
 | Day | Stars |
 |-----|-------|
 | 1   | ⭐⭐  |
-| 2   |       |
+| 2   | ⭐    |
 | 3   |       |
 | 4   |       |
 | 5   |       |
@@ -23,7 +23,7 @@ Every line of solution code here is written by hand. The point is to learn Rust,
 | 11  |       |
 | 12  |       |
 
-**Total: 2 / 24 ⭐**
+**Total: 3 / 24 ⭐**
 
 ## Structure
 
